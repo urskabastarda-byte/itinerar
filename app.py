@@ -220,6 +220,7 @@ AIRLINE_NAMES = {
     "GF": "Gulf Air",
     "ME": "Middle East Airlines",
     "W4": "Wizz Air",
+    "D8": "Norwegian",
 }
 
 

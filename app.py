@@ -553,7 +553,10 @@ def render_copyable_table(rows):
     headers = list(rows[0].keys())
 
     table_style = (
-        "border-collapse:collapse;"
+        "border-collapse:separate;"
+        "border-spacing:0;"
+        "border-radius:8px;"
+        "overflow:hidden;"
         "width:auto;"
         "max-width:100%;"
         "font-family:Arial,Helvetica,sans-serif;"

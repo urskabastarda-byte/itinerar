@@ -91,6 +91,7 @@ AIRPORTS = {
     "XTI": ("Železniška postaja Madrid Chamartin", "Europe/Madrid"),
     "YJC": ("Železniška postaja A Coruña", "Europe/Madrid"),
     "ZMU": ("Železniška postaja München", "Europe/Berlin"),
+    "XER": ("Strasbourg-Ville železniška postaja", "Europe/Zurich"),
 }
 
 

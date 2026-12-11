@@ -680,7 +680,9 @@ def render_copyable_table(rows):
           </span>
 
           <div style="overflow-x:auto;">
-            {table_html}
+            <div style="border-radius:8px; overflow:hidden;">
+              {table_html}
+            </div>
           </div>
         </div>
 

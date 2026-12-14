@@ -500,7 +500,13 @@ def parse_segments(raw):
 # ---------------------------------------------------------
 # PRIKAZ BESEDILA IN TABELE
 # ---------------------------------------------------------
+def format_arrival(segment):
+    days_later = (segment["arrival_date"] - segment["date"]).days
 
+    if days_later > 0:
+        return f"{segment['arrival']} (+{days_later})"
+
+    return segment["arrival"]
 def format_text(segments):
     lines = []
 
@@ -516,7 +522,7 @@ def format_text(segments):
 
         lines.append(
             f"{date_text} | {segment['flight']} | {route} | "
-            f"{segment['departure']}–{segment['arrival']} | {duration}"
+            f"{segment['departure']}–{format_arrival(segment)} | {duration}"
         )
 
     return "\n".join(lines)
@@ -534,7 +540,7 @@ def display_table(segments):
                 f"{segment['destination_city']} ({segment['destination']})"
             ),
             "Odhod": segment["departure"],
-            "Prihod": segment["arrival"],
+            "Prihod": format_arrival(segment),
             "Trajanje leta": format_duration(segment["duration_minutes"]),
             "Čas prestopa": format_duration(segment["layover_minutes"]),
         })
